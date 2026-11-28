@@ -1,0 +1,449 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nights at the Stellar Theater 1</title>
+<meta name="description" content="Videojuego 3D de terror y supervivencia con cámaras de vigilancia. Sobrevive cuatro noches en el Teatro Estelar. Juega en tu navegador.">
+<meta property="og:title" content="Nights at the Stellar Theater 1">
+<meta property="og:description" content="Cuatro noches. Cinco animatrónicos. Una función que nunca terminó.">
+<meta property="og:image" content="img/elenco.jpg">
+<meta name="theme-color" content="#0e0a12">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Playfair+Display:ital,wght@0,700;0,900;1,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="topbar" id="topbar">
+  <a class="brand" href="#inicio" aria-label="Nights at the Stellar Theater 1, inicio">
+    <span class="brand-star" aria-hidden="true">★</span>
+    <span>Stellar Theater</span>
+  </a>
+  <nav class="nav" aria-label="Secciones">
+    <a href="#historia">Historia</a>
+    <a href="#como-jugar">Cómo jugar</a>
+    <a href="#elenco">Elenco</a>
+    <a href="#camaras">Cámaras</a>
+    <a href="#noches">Noches</a>
+  </nav>
+  <button class="btn btn-small" data-play type="button">Jugar</button>
+</header>
+
+<main>
+
+<!-- HERO -->
+<section class="hero" id="inicio">
+  <div class="hero-bg" style="background-image:url('img/menu.jpg')" role="img" aria-label="Tuba, el elefante animatrónico, en la penumbra del teatro"></div>
+  <div class="hero-shade"></div>
+  <div class="hero-inner">
+    <p class="eyebrow">Survival horror · 3D · Cámaras de vigilancia</p>
+    <h1>
+      <span class="h1-small">Nights at the</span>
+      <span class="h1-big">Stellar Theater</span>
+      <span class="h1-num">1</span>
+    </h1>
+    <p class="lead">Cuatro noches. Cinco animatrónicos. Una función que nunca terminó. Vigila las cámaras, cuida la energía y llega vivo a las 6&nbsp;AM.</p>
+    <div class="hero-actions">
+      <button class="btn btn-big" data-play type="button">
+        <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M8 5v14l11-7z" fill="currentColor"/></svg>
+        Jugar
+      </button>
+      <a class="btn btn-ghost" href="#como-jugar">Cómo se juega</a>
+    </div>
+    <ul class="chips">
+      <li>Unity 6</li>
+      <li>En tu navegador</li>
+      <li>Chrome · Edge · Firefox</li>
+      <li>+13 años</li>
+      <li>~25–30 min</li>
+    </ul>
+  </div>
+</section>
+
+<!-- HISTORIA -->
+<section class="section" id="historia">
+  <div class="wrap split">
+    <div class="reveal">
+      <p class="eyebrow">Sinopsis</p>
+      <h2>La Función de la Luna Roja</h2>
+      <p>En 1987, el Circo Estelar de Don Aurelio Estrella cerró tras un incendio en pleno número final. Cinco jóvenes artistas desaparecieron. Don Aurelio había construido cinco animatrónicos para reemplazar a los animales del espectáculo, y fueron los únicos que quedaron en pie sobre el escenario.</p>
+      <p>Treinta y nueve años después, un empresario reabre el <strong>Teatro Estelar</strong> y contrata a Mateo Rivas, un joven que necesita dinero rápido, como guardia nocturno. Cada noche escucha una grabación de Ernesto, el vigilante anterior, y descubre que los animatrónicos no fallan: <em>quieren terminar su última función.</em></p>
+      <p>Desde una pequeña oficina solo tienes una tablet con cámaras, dos puertas con luz y una reserva limitada de energía. Vigílalos, anticipa sus rutas y administra cada porcentaje.</p>
+    </div>
+    <figure class="reveal frame">
+      <img src="img/elenco.jpg" alt="El elenco animatrónico: Frac, Madame Plumas, Tuba, Rufián y Chispa" loading="lazy">
+      <figcaption>El elenco original: Frac, Madame Plumas, Tuba, Rufián y Chispa.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- NOCHES (historia por noche) -->
+<section class="section section-alt" id="noches">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <p class="eyebrow">Progresión</p>
+      <h2>Cuatro noches, de 12&nbsp;AM a 6&nbsp;AM</h2>
+      <p class="muted">Cada noche dura 6 minutos reales (60 segundos por hora). Con cada una sube la IA de todos los personajes, se acortan las oportunidades de movimiento y aumenta el consumo de energía.</p>
+    </div>
+
+    <div class="nights">
+      <article class="night reveal">
+        <span class="night-n">1</span>
+        <h3>Ensayo General</h3>
+        <p>Ernesto da la bienvenida y explica cámaras, puertas y energía. Dice que los animatrónicos solo están practicando.</p>
+        <span class="tag">Tutorial guiado por Ernesto</span>
+      </article>
+      <article class="night reveal">
+        <span class="night-n">2</span>
+        <h3>Estreno</h3>
+        <p>Ernesto advierte sobre Plumas y Rufián. La llamada se corta con un golpe seco.</p>
+        <span class="tag">Cortes de cámara de 3 s</span>
+      </article>
+      <article class="night reveal">
+        <span class="night-n">3</span>
+        <h3>Función de Gala</h3>
+        <p>En una cámara aparece el cartel del elenco de 1987 con cinco rostros tachados. Ernesto confiesa que renunció al verlos mirar fijo a la cámara.</p>
+        <span class="tag">Parpadeo de luces y ruido en cámaras</span>
+      </article>
+      <article class="night reveal">
+        <span class="night-n">4</span>
+        <h3>Función Final</h3>
+        <p>Última grabación: el elenco original quedó atrapado dentro de los trajes. Debes resistir hasta el amanecer.</p>
+        <span class="tag">Apagones breves y falsas alarmas</span>
+      </article>
+    </div>
+
+    <p class="finale reveal">Si sobrevives a la Noche 4, a las 6&nbsp;AM los cinco animatrónicos quedan inmóviles, hacen una reverencia al público vacío y el telón se cierra: <em>“Fin de la función”.</em></p>
+
+    <div class="table-scroll reveal" role="region" aria-label="Tabla de dificultad por noche" tabindex="0">
+      <table>
+        <caption>Dificultad por noche <span>(valores sujetos a ajuste con las pruebas)</span></caption>
+        <thead>
+          <tr><th scope="col">Elemento</th><th scope="col">Noche 1</th><th scope="col">Noche 2</th><th scope="col">Noche 3</th><th scope="col">Noche 4</th></tr>
+        </thead>
+        <tbody>
+          <tr><th scope="row">Tuba · IA (0–20)</th><td>4</td><td>8</td><td>12</td><td>17</td></tr>
+          <tr><th scope="row">Frac · IA</th><td>3</td><td>6</td><td>10</td><td>15</td></tr>
+          <tr><th scope="row">Chispa · IA</th><td>2</td><td>5</td><td>9</td><td>14</td></tr>
+          <tr><th scope="row">Rufián · IA</th><td>2</td><td>5</td><td>9</td><td>14</td></tr>
+          <tr><th scope="row">Plumas · IA</th><td>1</td><td>4</td><td>8</td><td>13</td></tr>
+          <tr><th scope="row">Intervalo de oportunidad</th><td>5,5 s</td><td>5,0 s</td><td>4,5 s</td><td>4,0 s</td></tr>
+          <tr><th scope="row">Multiplicador de energía</th><td>×1,0</td><td>×1,15</td><td>×1,3</td><td>×1,5</td></tr>
+          <tr><th scope="row">Descarga de música (Plumas)</th><td>1,0 %/s</td><td>1,4 %/s</td><td>1,8 %/s</td><td>2,3 %/s</td></tr>
+          <tr><th scope="row">Salto doble de Tuba</th><td>10 %</td><td>15 %</td><td>22 %</td><td>30 %</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- COMO JUGAR -->
+<section class="section" id="como-jugar">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <p class="eyebrow">Manual del vigilante</p>
+      <h2>Cómo jugar</h2>
+      <p class="muted">Vista fija en primera persona desde la oficina. La cámara gira ±35° siguiendo el mouse. Nunca ves a Mateo: solo lo escuchas respirar.</p>
+    </div>
+
+    <div class="howto">
+      <div class="reveal">
+        <h3 class="h3-line">Controles</h3>
+        <dl class="controls">
+          <div><dt>Girar la vista</dt><dd>Mouse hacia los bordes izquierdo y derecho</dd></div>
+          <div><dt>Abrir / cerrar la tablet</dt><dd>Barra inferior con el mouse o <kbd>Espacio</kbd></dd></div>
+          <div><dt>Cambiar de cámara</dt><dd>Clic en CAM 1 a CAM 8 del mapa de la tablet</dd></div>
+          <div><dt>Puerta</dt><dd>Clic en el botón de puerta (izquierda o derecha)</dd></div>
+          <div><dt>Luz de pasillo</dt><dd>Mantener clic en el botón de luz (izquierda o derecha)</dd></div>
+          <div><dt>Lámpara central</dt><dd>Mantener clic en la lámpara para alumbrar el pasillo central</dd></div>
+          <div><dt>Dar cuerda a Plumas</dt><dd>Con CAM 6 abierta, mantener clic en “Dar cuerda”</dd></div>
+          <div><dt>Pausa</dt><dd><kbd>Esc</kbd></dd></div>
+        </dl>
+      </div>
+
+      <div class="reveal">
+        <h3 class="h3-line">Energía</h3>
+        <p class="muted">Empiezas con 100&nbsp;%. Si llega a 0 se apagan luces, puertas y cámaras, y comienza el ataque de Tuba.</p>
+        <ul class="power">
+          <li><span>Base (siempre activa)</span><b>0,12 × noche</b></li>
+          <li><span>Cada puerta cerrada</span><b>+0,08</b></li>
+          <li><span>Cada luz de pasillo</span><b>+0,08</b></li>
+          <li><span>Tablet abierta</span><b>+0,06</b></li>
+        </ul>
+        <p class="small muted">Consumo en % por segundo. Multiplicador de la noche: N1 ×1,0 · N2 ×1,15 · N3 ×1,3 · N4 ×1,5.</p>
+
+        <h3 class="h3-line">Reglas</h3>
+        <ul class="rules">
+          <li>Los animatrónicos se mueven por <strong>oportunidades de movimiento</strong>: cada cierto intervalo se sortea un número del 1 al 20 y, si es menor o igual a su nivel de IA, actúan.</li>
+          <li><strong>Ganas la noche</strong> si el reloj llega a las 6&nbsp;AM con vida. <strong>Ganas el juego</strong> al completar la Noche 4.</li>
+          <li><strong>Pierdes</strong> si un animatrónico entra a la oficina (jumpscare) o si Tuba ataca tras el apagón.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="office reveal">
+      <img src="img/oficina.jpg" alt="La oficina del vigilante con el escritorio, el ventilador, la tablet y las puertas laterales" loading="lazy">
+      <p><b>La oficina.</b> Escritorio metálico con ventilador, la tablet en la parte inferior y dos puertas laterales blindadas, cada una con botón de cierre y luz de pasillo.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ELENCO -->
+<section class="section section-alt" id="elenco">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <p class="eyebrow">El elenco</p>
+      <h2>Cinco estrellas, ninguna se ha ido</h2>
+      <p class="muted">Animales desgastados, con óxido, pintura descascarada, ojos luminosos y sombrero de copa.</p>
+    </div>
+
+    <!-- Tuba destacada -->
+    <article class="star-card reveal" id="tuba">
+      <div class="star-img"><img src="img/chars/tuba.jpg" alt="Tuba, el elefante morado con moño rojo y sombrero de copa" loading="lazy"></div>
+      <div class="star-body">
+        <p class="eyebrow">Antagonista principal · Elefante</p>
+        <h3>Tuba</h3>
+        <p class="muted">Líder del elenco. Elefante morado con moño rojo y sombrero de copa. Activo desde la Noche 1.</p>
+        <p class="mech-label">Mecánica del pasillo y la lámpara <span>(estilo Foxy de FNAF 2)</span></p>
+        <p>Tuba <strong>salta de forma errática entre las cámaras</strong> CAM 1, 2, 7 y 8, a veces volviendo sobre sus pasos o saltando de una sala a otra sin pasar por las intermedias. Cuando llega al pasillo central, viene directo por el medio.</p>
+        <ol class="stages three">
+          <li><b>1</b><span>Salta entre CAM 1, 2, 7 y 8</span></li>
+          <li><b>2</b><span>Aparece en el pasillo central (CAM 8) y avanza hacia ti</span></li>
+          <li class="run"><b>3</b><span>Si no lo alumbras a tiempo: ¡jumpscare!</span></li>
+        </ol>
+        <ul class="facts">
+          <li><strong>La lámpara del pasillo:</strong> cuando aparece por el medio, mantén clic en la lámpara para alumbrarlo y hacerlo retroceder. Si no lo alumbras a tiempo, te ataca. Las puertas no lo detienen.</li>
+          <li><strong>Regla de mirada:</strong> solo se mueve cuando no lo estás viendo en la tablet. Si lo ves, queda congelado.</li>
+          <li><strong>Salto doble:</strong> en cada movimiento tiene una probabilidad (10&nbsp;% en la Noche 1, 30&nbsp;% en la Noche 4) de avanzar dos salas.</li>
+          <li><strong>Apagón:</strong> si la energía llega a 0, suena una melodía distorsionada de trompeta, sus ojos brillan frente a la oficina y ataca tras 8 a 20 segundos.</li>
+          <li><strong>Pista sonora:</strong> su risa de trompeta se oye más fuerte mientras más cerca de la oficina está.</li>
+        </ul>
+      </div>
+    </article>
+
+    <div class="cast">
+      <article class="char reveal">
+        <img src="img/chars/frac.jpg" alt="Frac, el pingüino" loading="lazy">
+        <div>
+          <p class="eyebrow">Pingüino · Puerta izquierda</p>
+          <h3>Frac</h3>
+          <p>Avanza por oportunidades de movimiento cuando no lo ves. Si la puerta está abierta al llegar al marco, entra y ataca tras 3 a 5 segundos; si está cerrada, golpea y retrocede a CAM 2. Enciende la <strong>luz</strong> del pasillo para comprobar si está ahí.</p>
+          <p class="route">CAM 1 → CAM 2 → CAM 7 → CAM 4 → puerta izquierda</p>
+        </div>
+      </article>
+
+      <article class="char reveal">
+        <img src="img/chars/chispa.jpg" alt="Chispa, la suricata" loading="lazy">
+        <div>
+          <p class="eyebrow">Suricata · Puerta derecha</p>
+          <h3>Chispa</h3>
+          <p>Hace el recorrido espejo de Frac por el lado derecho. En el pasillo se levanta sobre sus patas y espía por la ventana. Con la puerta abierta ataca; con la puerta cerrada golpea el vidrio y retrocede. Se detecta con la <strong>luz</strong> del botón derecho.</p>
+          <p class="route">CAM 1 → CAM 2 → CAM 5 → puerta derecha</p>
+        </div>
+      </article>
+
+      <article class="char reveal">
+        <img src="img/chars/rufian.jpg" alt="Rufián, el mapache" loading="lazy">
+        <div>
+          <p class="eyebrow">Mapache · Acecho y carrera (Foxy de FNAF 1)</p>
+          <h3>Rufián</h3>
+          <p>Se esconde tras el <strong>telón rojo (CAM 3)</strong> y avanza por <strong>5 etapas de acecho</strong> mientras no miras esa cámara: 0 escondido, 1 asoma el hocico, 2 medio cuerpo, 3 fuera del telón, 4 carrera.</p>
+          <p>Si miras CAM 3, un temporizador corto detiene su avance. En la etapa 4 corre por el <strong>pasillo izquierdo</strong> en unos 4 segundos. Con la puerta izquierda cerrada, golpea con fuerza y roba energía (1&nbsp;% por golpe, más en noches altas); con la puerta abierta, ataca.</p>
+        </div>
+      </article>
+
+      <article class="char reveal">
+        <img src="img/chars/plumas.jpg" alt="Madame Plumas, el loro" loading="lazy">
+        <div>
+          <p class="eyebrow">Loro · Carrillón</p>
+          <h3>Madame Plumas</h3>
+          <p>Un carrillón con una melodía suave la mantiene calmada sobre su percha en <strong>CAM 6</strong>. La barra de música se descarga sola: abre CAM 6 y mantén clic en <strong>Dar cuerda</strong> para recargarla.</p>
+          <p>Si llega a 0, la melodía se detiene y Plumas sale volando. Tras 10 a 14 segundos de aleteos cada vez más cercanos, aparece en la oficina. Si repones música en los primeros 4 segundos tras el primer aleteo, vuelve a su percha. Entra por el techo: las puertas no la detienen.</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- CAMARAS -->
+<section class="section" id="camaras">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <p class="eyebrow">Teatro Estelar</p>
+      <h2>Ocho cámaras</h2>
+      <p class="muted">Escenario elevado, platea, telón rojo, camerinos, tres pasillos y la oficina. Selecciona una cámara para verla como en la tablet.</p>
+    </div>
+
+    <div class="cams reveal">
+      <div class="monitor">
+        <div class="screen" id="camScreen">
+          <img id="camImg" src="img/cams/cam1.jpg" alt="CAM 1, Escenario principal">
+          <div class="scan" aria-hidden="true"></div>
+          <div class="vignette" aria-hidden="true"></div>
+          <div class="hud hud-tl"><span class="rec" aria-hidden="true"></span> <span id="camLabel">CAM 1</span></div>
+          <div class="hud hud-br" id="camPlace">Escenario principal</div>
+        </div>
+        <div class="cam-info" aria-live="polite">
+          <p class="cam-who">Aparecen: <b id="camWho"></b></p>
+          <p id="camDesc"></p>
+        </div>
+      </div>
+      <div class="cam-buttons" role="tablist" aria-label="Cámaras" id="camButtons"></div>
+    </div>
+
+    <figure class="map reveal">
+      <svg viewBox="0 0 1000 640" role="img" aria-labelledby="mapTitle mapDesc">
+        <title id="mapTitle">Mapa del teatro y rutas de los animatrónicos</title>
+        <desc id="mapDesc">Frac va del escenario a la platea, camerinos, pasillo izquierdo y puerta izquierda. Chispa va del escenario a la platea, pasillo derecho y puerta derecha. Rufián corre desde el telón por el pasillo izquierdo. Tuba salta entre escenario, platea, camerinos y pasillo central. Plumas vuela desde su percha hasta la oficina.</desc>
+        <defs>
+          <marker id="aBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#5b9bff"/></marker>
+          <marker id="aOrange" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#ffa43a"/></marker>
+          <marker id="aRed" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#ff5a5f"/></marker>
+          <marker id="aPurple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#b887ff"/></marker>
+          <marker id="aGreen" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#4fd194"/></marker>
+        </defs>
+
+        <!-- nodos -->
+        <g class="node">
+          <rect x="40" y="30" width="240" height="90" rx="12"/><text x="62" y="62" class="n-t">CAM 3</text><text x="160" y="98" class="n-s" text-anchor="middle">Telón rojo</text>
+          <rect x="360" y="30" width="280" height="90" rx="12" class="n-hot"/><text x="382" y="62" class="n-t">CAM 1</text><text x="500" y="98" class="n-s" text-anchor="middle">Escenario principal</text>
+          <rect x="720" y="30" width="240" height="90" rx="12"/><text x="742" y="62" class="n-t">CAM 6</text><text x="840" y="98" class="n-s" text-anchor="middle">Percha / Marionetas</text>
+          <rect x="40" y="215" width="240" height="90" rx="12"/><text x="62" y="247" class="n-t">CAM 7</text><text x="160" y="283" class="n-s" text-anchor="middle">Camerinos</text>
+          <rect x="360" y="215" width="280" height="90" rx="12"/><text x="382" y="247" class="n-t">CAM 2</text><text x="500" y="283" class="n-s" text-anchor="middle">Platea y butacas</text>
+          <rect x="40" y="400" width="240" height="90" rx="12"/><text x="62" y="432" class="n-t">CAM 4</text><text x="160" y="468" class="n-s" text-anchor="middle">Pasillo izquierdo</text>
+          <rect x="380" y="400" width="240" height="90" rx="12"/><text x="402" y="432" class="n-t">CAM 8</text><text x="500" y="468" class="n-s" text-anchor="middle">Pasillo central</text>
+          <rect x="720" y="400" width="240" height="90" rx="12"/><text x="742" y="432" class="n-t">CAM 5</text><text x="840" y="468" class="n-s" text-anchor="middle">Pasillo derecho</text>
+          <rect x="360" y="545" width="280" height="70" rx="12" class="n-office"/><text x="500" y="587" class="n-o" text-anchor="middle">OFICINA DEL VIGILANTE</text>
+        </g>
+
+        <!-- Frac (azul) -->
+        <g fill="none" stroke="#5b9bff" stroke-width="3.5" marker-end="url(#aBlue)">
+          <path d="M440 122 L440 211"/>
+          <path d="M358 260 L284 260"/>
+          <path d="M160 307 L160 396"/>
+          <path d="M200 492 C 220 560, 300 575, 356 578"/>
+        </g>
+        <!-- Chispa (naranja) -->
+        <g fill="none" stroke="#ffa43a" stroke-width="3.5" marker-end="url(#aOrange)">
+          <path d="M560 122 L560 211"/>
+          <path d="M640 290 C 700 320, 760 350, 800 396"/>
+          <path d="M840 492 C 820 550, 720 566, 644 566"/>
+        </g>
+        <!-- Tuba (rojo, discontinuo) -->
+        <g fill="none" stroke="#ff5a5f" stroke-width="4" stroke-dasharray="11 8" marker-end="url(#aRed)">
+          <path d="M110 124 C 10 220, 10 330, 70 396"/>
+          <path d="M110 492 C 130 580, 250 600, 356 596"/>
+        </g>
+        <!-- Rufián (morado) -->
+        <g fill="none" stroke="#b887ff" stroke-width="3" marker-start="url(#aPurple)" marker-end="url(#aPurple)">
+          <path d="M380 122 L270 222"/>
+          <path d="M280 275 L358 275"/>
+          <path d="M500 307 L500 396"/>
+        </g>
+        <path d="M500 492 L500 541" fill="none" stroke="#b887ff" stroke-width="4" marker-end="url(#aPurple)"/>
+        <!-- Plumas (verde) -->
+        <path d="M940 122 C 1010 250, 1010 610, 646 602" fill="none" stroke="#4fd194" stroke-width="3.5" stroke-dasharray="2 8" stroke-linecap="round" marker-end="url(#aGreen)"/>
+
+        <text x="350" y="536" class="n-lbl" text-anchor="end">Puerta izq.</text>
+        <text x="650" y="536" class="n-lbl">Puerta der.</text>
+
+      </svg>
+      <ul class="legend-html">
+        <li><i style="background:#5b9bff"></i><b>Frac:</b> escenario → platea → camerinos → pasillo izq. → puerta izq.</li>
+        <li><i style="background:#ffa43a"></i><b>Chispa:</b> escenario → platea → pasillo der. → puerta der.</li>
+        <li><i class="dash" style="--c:#ff5a5f"></i><b>Rufián:</b> telón → carrera por el pasillo izquierdo → puerta izq.</li>
+        <li><i style="background:#b887ff"></i><b>Tuba:</b> salta al azar entre CAM 1, 2, 7 y 8; en el pasillo central hay que alumbrarlo con la lámpara</li>
+        <li><i class="dot" style="--c:#4fd194"></i><b>Plumas:</b> si se acaba la música, vuela hasta la oficina</li>
+      </ul>
+      <figcaption>Mapa del teatro con las rutas de cada animatrónico.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- AMBIENTE -->
+<section class="section section-alt" id="ambiente">
+  <div class="wrap split">
+    <div class="reveal">
+      <p class="eyebrow">Ambiente</p>
+      <h2>Estilo visual y sonido</h2>
+      <p>Terror de circo abandonado con paleta oscura (púrpuras, marrones y rojos desgastados), acentos ámbar, piso de ajedrez blanco y negro, estrellas de papel colgantes y paredes de ladrillo.</p>
+      <p>La imagen de las cámaras usa texturas de baja resolución con ruido, líneas de escaneo y viñeta. La iluminación combina luces puntuales tenues, un foco cálido sobre el escenario y parpadeos.</p>
+      <ul class="rules">
+        <li><strong>Música y ambiente:</strong> ambiente grave en el menú y la oficina; la melodía del carrillón de Plumas se distorsiona cuando se agota.</li>
+        <li><strong>Efectos:</strong> puertas, luz, tablet, golpes de Rufián, aleteo de Plumas, pasos metálicos, risa de trompeta, golpes en el vidrio de Chispa y jumpscare.</li>
+        <li><strong>Voces:</strong> grabaciones de Ernesto al inicio de cada noche, con subtítulos.</li>
+        <li><strong>Volumen:</strong> controles en el menú de pausa.</li>
+      </ul>
+    </div>
+    <figure class="reveal frame">
+      <img src="img/cams/cam7.jpg" alt="CAM 7, los camerinos con espejos de bombillas y percheros de trajes antiguos" loading="lazy">
+      <figcaption>Camerinos (CAM 7).</figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- CTA FINAL -->
+<section class="cta">
+  <div class="wrap reveal">
+    <p class="eyebrow">Se levanta el telón</p>
+    <h2>¿Aguantarás hasta las 6&nbsp;AM?</h2>
+    <button class="btn btn-big" data-play type="button">
+      <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M8 5v14l11-7z" fill="currentColor"/></svg>
+      Jugar ahora
+    </button>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <p>Nights at the Stellar Theater 1 · Hecho con Unity 6 · Juego web (WebGL)</p>
+</footer>
+
+<!-- Selector de modo -->
+<dialog id="modeDialog" class="dialog" aria-labelledby="modeTitle">
+  <form method="dialog" class="dialog-close-form"><button class="icon-btn" aria-label="Cerrar">✕</button></form>
+  <p class="eyebrow">Antes de empezar</p>
+  <h2 id="modeTitle">¿Cómo quieres jugar?</h2>
+  <div class="modes">
+    <button class="mode" type="button" data-mode="mini">
+      <span class="mode-ico mini" aria-hidden="true"><i></i></span>
+      <b>Mini pantalla</b>
+      <small>Ventana dentro de la página. Puedes ampliarla cuando quieras.</small>
+    </button>
+    <button class="mode" type="button" data-mode="full">
+      <span class="mode-ico full" aria-hidden="true"><i></i></span>
+      <b>Pantalla completa</b>
+      <small>Todo el monitor, sin distracciones. Recomendado.</small>
+    </button>
+  </div>
+  <p class="small muted">Se recomienda usar audífonos. Controles con mouse y teclado.</p>
+</dialog>
+
+<!-- Reproductor del juego -->
+<div id="player" class="player" hidden>
+  <div class="player-win" id="playerWin" role="dialog" aria-label="Nights at the Stellar Theater 1">
+    <div class="player-bar">
+      <span class="player-title"><span aria-hidden="true">★</span> Nights at the Stellar Theater 1</span>
+      <div class="player-actions">
+        <button class="icon-btn" id="btnToggle" type="button" aria-label="Pantalla completa" title="Pantalla completa">
+          <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+        <button class="icon-btn" id="btnClose" type="button" aria-label="Cerrar juego" title="Cerrar">✕</button>
+      </div>
+    </div>
+    <div class="player-stage">
+      <iframe id="gameFrame" title="Nights at the Stellar Theater 1" allow="fullscreen; autoplay; gamepad; clipboard-write" allowfullscreen referrerpolicy="no-referrer-when-downgrade"></iframe>
+      <div class="player-msg" id="playerMsg" aria-live="polite">
+        <div class="spinner" aria-hidden="true"></div>
+        <p>Cargando el teatro…</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script src="js/main.js"></script>
+</body>
+</html>
