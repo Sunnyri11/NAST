@@ -50,6 +50,10 @@
         <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M8 5v14l11-7z" fill="currentColor"/></svg>
         Jugar
       </button>
+      <button class="btn btn-ghost" data-trailer type="button">
+        <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M10 8.5v7l6-3.5z" fill="currentColor"/></svg>
+        Ver trailer
+      </button>
       <a class="btn btn-ghost" href="#como-jugar">Cómo se juega</a>
     </div>
     <ul class="chips">
@@ -393,6 +397,7 @@
       <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M8 5v14l11-7z" fill="currentColor"/></svg>
       Jugar ahora
     </button>
+    <button class="btn btn-ghost" data-trailer type="button">Ver trailer</button>
   </div>
 </section>
 
@@ -420,6 +425,15 @@
     </button>
   </div>
   <p class="small muted">Se recomienda usar audífonos. Controles con mouse y teclado.</p>
+</dialog>
+
+<!-- Trailer -->
+<dialog id="trailerDialog" class="dialog trailer" aria-label="Trailer de Nights at the Stellar Theater 1">
+  <form method="dialog" class="dialog-close-form"><button class="icon-btn" aria-label="Cerrar trailer">✕</button></form>
+  <div class="trailer-stage">
+    <video id="trailerVideo" controls playsinline preload="none"></video>
+    <div class="player-msg hide" id="trailerMsg"></div>
+  </div>
 </dialog>
 
 <!-- Reproductor del juego -->

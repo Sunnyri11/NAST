@@ -6,6 +6,8 @@
    * La carpeta "nast" vive junto a este index.html (repositorio de GitHub).
    * ------------------------------------------------------------------ */
   var GAME_URL = 'nast/index.html';
+  // Trailer: coloca nast.mp4 junto a este index.html (raíz del repositorio).
+  var TRAILER_URL = 'nast.mp4';
 
   /* ---------- Revelado al hacer scroll ---------- */
   var reveals = document.querySelectorAll('.reveal');
@@ -215,5 +217,41 @@
   // Esc en la página (cuando el foco no está dentro del juego) cierra la mini pantalla
   document.addEventListener('keydown', function (e) {
     if (e.key === 'Escape' && !player.hidden && mode === 'mini') closePlayer();
+  });
+
+  /* ---------- Trailer ---------- */
+  var trailerDialog = document.getElementById('trailerDialog');
+  var trailerVideo = document.getElementById('trailerVideo');
+  var trailerMsg = document.getElementById('trailerMsg');
+  var trailerTrigger = null;
+
+  function openTrailer(trigger) {
+    trailerTrigger = trigger || null;
+    trailerMsg.classList.add('hide');
+    trailerVideo.hidden = false;
+    trailerVideo.src = TRAILER_URL;
+    if (typeof trailerDialog.showModal === 'function') trailerDialog.showModal();
+    else trailerDialog.setAttribute('open', '');
+    var p = trailerVideo.play();
+    if (p && p.catch) p.catch(function () { /* el usuario puede pulsar play */ });
+  }
+  function resetTrailer() {
+    trailerVideo.pause();
+    trailerVideo.removeAttribute('src');
+    trailerVideo.load();               // libera la descarga
+    if (trailerTrigger) { try { trailerTrigger.focus({ preventScroll: true }); } catch (e) {} }
+  }
+  trailerVideo.addEventListener('error', function () {
+    if (!trailerVideo.getAttribute('src')) return;
+    trailerVideo.hidden = true;
+    trailerMsg.innerHTML = '<h3>El trailer aún no está disponible</h3><p>Vuelve pronto.</p><p class="small">Para quien publica: sube <code>' + TRAILER_URL + '</code> a la raíz del repositorio, junto a <code>index.html</code>.</p>';
+    trailerMsg.classList.remove('hide');
+  });
+  trailerDialog.addEventListener('close', resetTrailer);
+  trailerDialog.addEventListener('click', function (e) {
+    if (e.target === trailerDialog) trailerDialog.close();
+  });
+  document.querySelectorAll('[data-trailer]').forEach(function (b) {
+    b.addEventListener('click', function () { openTrailer(b); });
   });
 })();
